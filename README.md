@@ -1,6 +1,6 @@
-# GoMyCode Projects 🚀
+# Gomycode Projects 🚀
 
-Welcome to my GoMyCode bootcamp repository! This repository contains my web and AI development projects.
+Welcome to my Gomycode bootcamp repository! This repository contains my web and AI development projects.
 
 ## 📁 Projects Included
 
