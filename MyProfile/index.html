@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> <!-- Naming my Webpage and placing the pink icon -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Syrine's Website</title>
+    <link rel="icon" type="image/png" href="./favicon.png">
+</head>
+<body>
+    <header id="Top"> 
+    <!-- Header of my page containing a highlighted name with all the navigators you will need while browsing -->
+        <mark><b>Syrine Souid's Website</b></mark>
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#Education">Education</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+        
+        <!-- Going directly to the bottom-->
+        <p><a href="#footer">Bottom ↓</a></p>
+    </header>
+        
+    <main> <!-- Main Content that wraps all the primary sections -->
+        <!-- Dividing the tasks into small sections to keep the code cleaner -->
+        <section id="Home">
+            <h1>INTRODUCTION</h1>
+            <p>Welcome to my personal website. Here, you will find all the professional details that you need to get to know me.</p>
+            <!-- Including my image -->
+            <img src="./profile.jpeg" alt="Portrait of Syrine Souid" width="270"><br>
+        </section>
+
+        <section id="About">
+            <article>
+            <!-- Article is used to give info about me while respecting the hierarchy of an html file-->
+                <h2>About Me</h2>
+                <p>
+                Hello dear reader. I am <strong>Syrine Souid</strong> a graduate electrical engineer <i>since 2024</i> <strong>specialized in IoT and Embedded Systems</strong>. <br>
+                I am currently learning <b>AI development </b> at <b>Gomycode</b>. So far, this bootcamp has been a great experience
+                allowing me to combine my engineering background with new tech to develop better connected solutions.
+                </p>
+            </article>
+        </section>
+
+        <section id="Education">
+            <h2>Education</h2>
+            <!-- Working on an unordered list -->
+            <ul>
+                <li><b>AI Development Bootcamp</b>- Gomycode (In progress)</li><br>
+                <li><b>Engineering degree in Electrical Engineering, IoT and Embedded Systems</b>- ENIS (2021-2024) </li><br>
+                <li><b>Preparatory Cycle (Physics-Chemistry)</b>- IPEI El Manar (2019-2021)</li><br>
+                <li><b>Baccalaureate in Experimental Sciences</b>- LAA (Bac 2019)</li>
+            </ul>
+        </section>
+
+        <section id="Skills">
+            <h2>Skills</h2>
+            <!-- Working on an ordered list -->
+            <ol type="1">
+                <li><mark>Embedded Systems</mark>
+                    <ul>
+                        <li>STM32</li>
+                        <li>Raspberry Pi</li>
+                        <li>ESP32</li>
+                        <li>ADC</li>
+                    </ul>
+                </li><br>
+                <li><mark>Programming</mark>
+                    <ul>
+                        <li>Python (PyQt5,NumPy, Pandas,...)</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>C & C#</li>
+
+                    </ul> 
+                </li><br>
+                <li><mark>IoT & Cloud</mark> (AWS Iot Core, MQTT, LoRa, 3G/4G connectivities)
+                </li><br>
+                <li><mark>Tools & Software</mark>
+                    <ul>
+                        <li>Altium Designer/KiCad</li>
+                        <li>VS Code</li>
+                        <li>Git/GitHub</li>
+                    </ul>
+                </li><br>
+
+                <li><mark>Web & AI development</mark></li>
+                
+
+            </ol>
+
+        </section>
+
+        <section>
+            <h2>Hobbies</h2>
+            I have many hobbies that I enjoy doing during my free time but here are the closest to my heart :
+            <!-- Using an unordered list with square bullet points --> 
+            <ul type="square">
+                <li>Baking & Cooking</li>
+                <li>Decorating & Organization</li>
+                <li>Reading</li>
+                <li>Playing Basketball</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>My Weekly Schedule</h2>
+            <!-- Demonstrating two HTML table techniques:
+                1) Creating a table inside a cell (Wednesday)
+                2) Row merging using rowspan="2" (Weekend) / learned separately
+            -->
+        
+            <table border="2"> <!-- Thicker borders for a more visible table -->
+                <tr>
+                    <th>Day</th>
+                    <th>Activity</th>
+                    <th>Time</th>
+                </tr>
+                <tr>
+                    <td>Monday-Tuesday</td>
+                    <td>Learning</td>
+                    <td>20h30-22h</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>
+                        <table>
+                            <tr><td>Review</td></tr>
+                            <tr><td>Rest</td></tr>
+
+                        </table>
+                    </td>
+                    <td>
+                        <table>
+                            <tr><td>3-4 Hours</td></tr>
+                            <tr><td>Rest of the day</td></tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Thursday-Friday</td>
+                    <td>Learning</td>
+                    <td>20h30-22h</td>
+                </tr>
+                <tr>
+                    <!-- Showing the use of rowspan -->
+                    <td rowspan="2">Weekend</td>
+                    <td>Doing hobbies & Having fun</td>
+                    <td>All the weekend</td>
+                </tr>
+                <tr>
+                    <td>Review</td>
+                    <td>2 Hours</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Favorite Websites</h2>
+            These are my favorite websites on a daily basis:
+            <ul>
+                <!-- Including useful links opened in new pages-->
+                <li><a href="https://www.pinterest.com/" target="_blank">Pinterest</a></li>
+                <li><a href="https://www.linkedin.com/feed/foryou/" target="_blank">LinkedIn</a></li>
+                <li><a href="https://www.instagram.com/?hl=en" target="_blank">Instagram</a></li>
+            </ul>
+        </section>
+
+        <section id="Contact">
+            <h2>Contact Me</h2>
+            <!-- Working on forms -->
+            <form action="">
+                <label ><b>First Name</b></label>
+                <input type="text" placeholder="Enter your first name"><br>
+
+                <label ><b>Last Name</b></label>
+                <input type="text" placeholder="Enter your last name"><br>
+
+                <label ><b>Email</b></label>
+                <input type="email" placeholder="Enter a valid email"><br>
+                
+                <label ><b>Password</b></label>
+                <input type="password" placeholder="Enter a strong password"><br>
+
+                <label><b>Gender</b></label>
+                <!-- Using radio to select only one type -->
+                <input type="radio" name="Gender" >Male
+                <input type="radio" name="Gender" >Female<br>
+
+                <label><b>Interests</b></label><br>
+                <!-- Using checkbox to select one or many interests -->
+                <input type="checkbox" name="Interests">AI Dev <br>
+                <input type="checkbox" name="Interests">Sports <br>
+                <input type="checkbox" name="Interests">Reading <br>
+                <input type="checkbox" name="Interests">Others <br><br>
+
+                <label><b>Country</b></label><br>
+                <select name="Country">
+                <!-- Using select to select a type from given choices  -->
+                 <!-- First option is disabled just to show a message/works like placeholder -->
+                <option disabled selected>Select your country</option>
+                <option>Tunisia</option>
+                <option>Algeria</option>
+                <option>Morocco</option>
+                <option>EU</option>
+                <option>USA</option>
+                <option>Others</option>
+                </select><br><br>
+
+                <!-- Adding text area for any requests needed-->
+                <label><b>Message</b></label><br>
+                <textarea rows="18" cols="70" placeholder="Enter your request here..."></textarea><br><br>
+            
+                <!-- Creating the submit button-->
+                <button type="submit"><b>Submit</b></button>
+
+            </form>
+        </section>
+    
+    </main>
+
+    <footer id="footer">
+        <br>
+        <!-- Opening a footer to place a horizontal line along with the copyrights-->
+        <hr>
+        <!-- Jumping back to the top-->
+        <p><a href="#Top">Top ↑</a></p>
+        <mark><b>© 2026 Syrine Souid. All rights reserved. Designed & built from scratch.</b></mark>
+    </footer>
+
+</body>
+</html>
