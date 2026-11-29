@@ -1,0 +1,55 @@
+body{
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(158, 33, 74);
+}
+
+h1,h3{
+    font-size: 20px;
+    color:palevioletred;
+}
+
+.profile{
+
+        background-color: rgb(145, 197, 247);
+        padding: 20px;
+        width: 400px;
+        margin:auto;  
+}
+
+#my-name{
+    font-size: 45px;
+    color: rgb(6, 6, 126);
+    text-align: center;
+}
+
+.description{
+    font-size: 30px;
+    font-family:fantasy;
+}
+
+.profile p{
+    color: rgb(143, 44, 168);
+    font-size: 28px;
+}
+
+button:hover{
+    outline: none;
+    color: rgb(52, 218, 52);
+}
+
+button:focus{
+    outline:none;
+    border:fuchsia dotted;
+}
+
+#my-name{
+    text-decoration:underline;
+}
+
+h1{
+    text-transform: uppercase;
+}
+button{
+    font-size: 25px;
+}
